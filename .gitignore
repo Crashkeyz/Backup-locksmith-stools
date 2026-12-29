@@ -1,0 +1,5 @@
+# PlatformIO build output and downloaded libraries (rebuilt by `pio run`)
+.pio/
+*.pyc
+__pycache__/
+.DS_Store
